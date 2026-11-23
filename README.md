@@ -6,6 +6,8 @@ This project involved investigating suspicious activity on a Windows endpoint us
 
 The investigation focused on reconstructing observed activity, analyzing process execution, correlating related events, and identifying potential attacker techniques across the endpoint.
 
+This investigation was completed as part of the TryHackMe "Monday Monitor" challenge. All findings are based on the data provided in that challenge.
+
 ## Key Investigation Findings
 
 The investigation uncovered a sequence of suspicious activities, including:
