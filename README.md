@@ -42,7 +42,7 @@ Through Wazuh and Sysmon telemetry, I:
 
 | Directory / File | Description |
 |---|---|
-| `evidence.md` | Screenshots of relevant Wazuh alerts and event details |
+| `evidence/screenshots.md` | Screenshots of relevant Wazuh alerts and event details |
 | `report/investigation-report.md` | Detailed investigation timeline, technical analysis, findings, and conclusion |
 
 ## Investigation Scope
