@@ -44,6 +44,6 @@ Through Wazuh and Sysmon telemetry, I:
 |---|---|
 | `investigation_report.md` | Detailed investigation methodology, traffic and MSI analysis, supporting evidence, reconstructed timeline, indicators of compromise, findings, and investigation limitations |
 
-**[View the Full Investigation Report](investigation_report.md)**
+**[View the Full Investigation Report](https://github.com/mwaithakake/wazuh-windows-threat-investigation/blob/main/report/investigation-report.md)**
 
 The investigation was conducted using available Wazuh alerts and Windows endpoint telemetry. Findings describe observed activity and evidence-supported interpretations; successful execution and resulting impact are distinguished from attempted actions where the available evidence does not establish the outcome.
