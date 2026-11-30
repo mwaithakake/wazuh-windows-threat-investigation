@@ -42,9 +42,8 @@ Through Wazuh and Sysmon telemetry, I:
 
 | Directory / File | Description |
 |---|---|
-| `evidence/screenshots.md` | Screenshots of relevant Wazuh alerts and event details |
-| `report/investigation-report.md` | Detailed investigation timeline, technical analysis, findings, and conclusion |
+| `investigation_report.md` | Detailed investigation methodology, traffic and MSI analysis, supporting evidence, reconstructed timeline, indicators of compromise, findings, and investigation limitations |
 
-## Investigation Scope
+**[View the Full Investigation Report](investigation_report.md)**
 
 The investigation was conducted using available Wazuh alerts and Windows endpoint telemetry. Findings describe observed activity and evidence-supported interpretations; successful execution and resulting impact are distinguished from attempted actions where the available evidence does not establish the outcome.
